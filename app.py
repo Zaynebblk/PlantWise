@@ -5,7 +5,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # --- 1. CONFIGURATION ---
-st.set_page_config(page_title="PlantWise Dashboard", page_icon="🌱", layout="wide")
+st.set_page_config(page_title="PlantWise Dashboard", page_icon="PlantWise.png", layout="wide")
 
 # --- 2. STYLE CSS AVANCÉ ---
 st.markdown("""
@@ -81,7 +81,7 @@ except FileNotFoundError:
 
 # --- 4. SIDEBAR ---
 with st.sidebar:
-    st.image("PlantWise.png", width=250) # J'ai aussi légèrement agrandi l'image pour aller avec la largeur
+    st.image("PlantWise.png", width=250) 
     st.title("Configuration")
     st.write("Ajustez les paramètres de votre champ :")
     st.markdown("---")
@@ -121,7 +121,7 @@ with col_left:
         """, unsafe_allow_html=True)
         
         # Conseils dynamiques
-        st.write("### 💡 Conseils d'expert")
+        st.write("### Conseils d'expert")
         if ph < 5.5: st.warning("Votre sol est acide. Prévoyez un amendement calcaire pour le " + pred)
         if rainfall < 60: st.error("Besoin critique d'irrigation pour cette culture dans vos conditions actuelles.")
         if N > 100: st.success("Teneur en Azote idéale pour une croissance rapide.")
